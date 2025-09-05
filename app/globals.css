@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Landing page helpers */
+.container {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+.card {
+  background: var(--background);
+  border-radius: 0.5rem;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
+
+/* Hero gradient used on landing */
+.bg-gradient-hero {
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 55%, #f1f5f9 100%);
+}
+
+@media (prefers-color-scheme: dark) {
+  .bg-gradient-hero {
+    background: linear-gradient(180deg, #071017 0%, #020405 100%);
+  }
+}
+
+/* Glass card for image and feature tiles */
+.glass-card {
+  background: rgba(255,255,255,0.6);
+  border: 1px solid rgba(255,255,255,0.6);
+  backdrop-filter: blur(6px);
+}
+
+@media (prefers-color-scheme: dark) {
+  .glass-card {
+    background: rgba(10,10,10,0.55);
+    border: 1px solid rgba(255,255,255,0.04);
+  }
+}
